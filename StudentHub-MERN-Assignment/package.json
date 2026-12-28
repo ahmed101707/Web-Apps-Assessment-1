@@ -1,0 +1,13 @@
+{
+  "name": "studenthub-mern-assignment",
+  "private": true,
+  "version": "1.0.0",
+  "description": "StudentHub MERN student task management application",
+  "scripts": {
+    "client:install": "npm --prefix client install",
+    "server:install": "npm --prefix server install",
+    "client": "npm --prefix client run dev",
+    "server": "npm --prefix server run dev",
+    "client:build": "npm --prefix client run build"
+  }
+}
